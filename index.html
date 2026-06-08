@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Gully Cricket</title>
+</head>
+<body>
+    <div id="game">
+        <h1>Gully Cricket</h1>
+        <!--Bat-->
+        <button class="choice-button" onclick="
+        let computerChoice = generateComputerChoice();
+        let resultMsg = getResult('Bat',computerChoice);
+        showResult('Bat',computerChoice,resultMsg);
+        "><img class="choice-image" src="images/Bat.png" alt="Bat_Image"></button>
+
+        <!--Ball-->
+        <button class="choice-button" onclick="
+        computerChoice = generateComputerChoice();
+        resultMsg = getResult('Ball',computerChoice);
+        showResult('Ball',computerChoice,resultMsg);
+        "><img class="choice-image"
+        src="images/Ball.png" alt="Ball_Image"></button>
+
+        <!--Stump-->
+        <button class="choice-button" onclick="
+        computerChoice = generateComputerChoice();
+        resultMsg = getResult('Stump',computerChoice);
+        showResult('Stump',computerChoice,resultMsg);
+        "><img class="choice-image" src="images/Stump.png" alt="Stump_Image"></button>
+
+        <div id="scorepara">
+            <h3 id="user-move"></h3>
+            <h3 id="computer-move"></h3>
+            <h3 id="result"></h3>
+            <h3 id="score"></h3>
+        </div>
+
+        <!--Reset-->
+        <button id="reset" onclick="localStorage.clear()
+        resetScore();
+        ">Reset</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
